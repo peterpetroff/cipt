@@ -62798,6 +62798,9 @@ http://starlatino.tv:8880/series/56987499846/qsFABugEV72C/569950.mp4
 #EXTINF:-1 tvg-id="" tvg-name="AMADA MÍA: LA ESENCIA DEL DESEO S01 E06 [Opción 1]" tvg-logo="http://redworld.pro:8880/images/1accae157a7b6eeecf8d229453c859c7.jpg" group-title="⭐️ Series Netflix ",AMADA MÍA: LA ESENCIA DEL DESEO S01 E06 [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/56987499846/qsFABugEV72C/569952.mp4
+#EXTINF:-1 tvg-id="" tvg-name="EL DON S01 E01 [Opción 1]" tvg-logo="http://redworld.pro:8880/images/9075da5f9890418b8b2ece98afd1d84f.jpg" group-title="⭐️ Series Netflix ",EL DON S01 E01 [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/series/56987499846/qsFABugEV72C/569987.mp4
 #EXTINF:-1 tvg-id="" tvg-name="RADIO ARAUCANA [Opción 2]" tvg-logo="http://goldfull.pro:8880/images/28549c31aec3e6498877bf73a10e53f4.png" group-title="⭐️ RADIOS CHILE",RADIO ARAUCANA [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/iptv044/eQqBgPMhWAku/166714
@@ -108491,6 +108494,9 @@ http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/569950.mp4
 #EXTINF:-1 tvg-id="" tvg-name="AMADA MÍA: LA ESENCIA DEL DESEO S01 E06 [Opción 2]" tvg-logo="http://redworld.pro:8880/images/1accae157a7b6eeecf8d229453c859c7.jpg" group-title="⭐️ Series Netflix ",AMADA MÍA: LA ESENCIA DEL DESEO S01 E06 [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/569952.mp4
+#EXTINF:-1 tvg-id="" tvg-name="EL DON S01 E01 [Opción 2]" tvg-logo="http://redworld.pro:8880/images/9075da5f9890418b8b2ece98afd1d84f.jpg" group-title="⭐️ Series Netflix ",EL DON S01 E01 [Opción 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/569987.mp4
 #EXTINF:-1 tvg-id="" tvg-name="2NE1 1ST JAPAN TOUR \ [Opción 1]" tvg-logo="http://redworld.pro:8880/images/f93ed9421a24b66ea9ffec1faa408b20.jpg" group-title="⭐️Conciertos",2NE1 1ST JAPAN TOUR \ [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/movie/Pancho11/RfB38XHJgUSX/558592.mkv
@@ -117998,9 +118004,6 @@ http://fortv.cc:8080/movie/Tony@Canon1211/6987564/321272.mp4
 #EXTINF:-1 tvg-id="" tvg-name="PROJECT HAIL MARY [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yihdXomYb5kTeSivtFndMy5iDmf.jpg" group-title="2026 Movies",PROJECT HAIL MARY [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/movie/Tony@Canon1211/6987564/321274.mp4
-#EXTINF:-1 tvg-id="" tvg-name="PIZZA UNDER FIRE [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/17VU3cN3apSe7KyIWexBkBvEcOc.jpg" group-title="2025 MOVIES",PIZZA UNDER FIRE [Opción 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/movie/Tony@Canon1211/6987564/321608.mp4
 #EXTINF:-1 tvg-id="" tvg-name="MAY DECEMBER [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zhV7B610l7hjlri4ywikJ18ONuq.jpg" group-title="Action Movies",MAY DECEMBER [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/movie/Tony@Canon1211/6987564/323328.mp4
@@ -118532,6 +118535,51 @@ http://fortv.cc:8080/Tony@Canon1211/6987564/335279
 #EXTINF:-1 tvg-id="" tvg-name="DOUBLE TROUBLE [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg" group-title="2026 Movies",DOUBLE TROUBLE [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/movie/Tony@Canon1211/6987564/335290.mp4
+#EXTINF:-1 tvg-id="" tvg-name="RECORD MINIMAL [Opción 1]" tvg-logo="" group-title="New Radio Stations",RECORD MINIMAL [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/306928
+#EXTINF:-1 tvg-id="" tvg-name="HTTP://RADIORECORD.HOSTINGRADIO.RU/PROGR96.AACP [Opción 1]" tvg-logo="" group-title="New Radio Stations",HTTP://RADIORECORD.HOSTINGRADIO.RU/PROGR96.AACP [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/306931
+#EXTINF:-1 tvg-id="" tvg-name="HTTP://RADIORECORD.HOSTINGRADIO.RU/RAPCLASSICS96.AACP [Opción 1]" tvg-logo="" group-title="New Radio Stations",HTTP://RADIORECORD.HOSTINGRADIO.RU/RAPCLASSICS96.AACP [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/306961
+#EXTINF:-1 tvg-id="" tvg-name="ETEPIRATEN.NL [Opción 1]" tvg-logo="" group-title="New Radio Stations",ETEPIRATEN.NL [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/306972
+#EXTINF:-1 tvg-id="" tvg-name="RADIO AUTNTICA CALI 660 AM [Opción 1]" tvg-logo="" group-title="New Radio Stations",RADIO AUTNTICA CALI 660 AM [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/306973
+#EXTINF:-1 tvg-id="" tvg-name="RADIO CANADA ICI MUSIQUE TROIS-RIVIERES - QC [Opción 1]" tvg-logo="" group-title="New Radio Stations",RADIO CANADA ICI MUSIQUE TROIS-RIVIERES - QC [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/306995
+#EXTINF:-1 tvg-id="" tvg-name="HTTP://KZRADIO.MEDIACAST.CO.IL/KZRADIO_LIVE/KZRADIO/ICECAST.AUDIO [Opción 1]" tvg-logo="" group-title="New Radio Stations",HTTP://KZRADIO.MEDIACAST.CO.IL/KZRADIO_LIVE/KZRADIO/ICECAST.AUDIO [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/307021
+#EXTINF:-1 tvg-id="" tvg-name="TENOBASE.FM AAC 256K [Opción 1]" tvg-logo="" group-title="New Radio Stations",TENOBASE.FM AAC 256K [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/307037
+#EXTINF:-1 tvg-id="" tvg-name="NDR 2 [Opción 1]" tvg-logo="" group-title="New Radio Stations",NDR 2 [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/307127
+#EXTINF:-1 tvg-id="" tvg-name="WMHT Classical 89.1 - Schenectady,NY [Opción 2]" tvg-logo="" group-title="New Radio Stations",WMHT Classical 89.1 - Schenectady,NY [Opción 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/307179
+#EXTINF:-1 tvg-id="" tvg-name="RDI 1 DEBRECEN [Opción 1]" tvg-logo="" group-title="New Radio Stations",RDI 1 DEBRECEN [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/307247
+#EXTINF:-1 tvg-id="" tvg-name="TENIKUM ONE [Opción 2]" tvg-logo="" group-title="New Radio Stations",TENIKUM ONE [Opción 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/Tony@Canon1211/6987564/307248
+#EXTINF:-1 tvg-id="" tvg-name="ROOM TEMPERATURE [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rRdpqidh2RCgdf2fFHTECQMZ1xF.jpg" group-title="2025 MOVIES",ROOM TEMPERATURE [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/movie/Tony@Canon1211/6987564/318361.mp4
+#EXTINF:-1 tvg-id="" tvg-name="WINTERSET [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k8ZlT5VMv3HaD8Up2afmaXnjiDf.jpg" group-title="2025 MOVIES",WINTERSET [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/movie/Tony@Canon1211/6987564/318363.mp4
+#EXTINF:-1 tvg-id="" tvg-name="PIZZA UNDER FIRE [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/17VU3cN3apSe7KyIWexBkBvEcOc.jpg" group-title="2025 MOVIES",PIZZA UNDER FIRE [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/movie/Tony@Canon1211/6987564/321608.mp4
 #EXTINF:-1 tvg-id="" tvg-name="3 DAYS TO KILL [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8xOH2JhBHPmk2ZCniBpWhiZ6xeC.jpg" group-title="Extra - EN-Movies",3 DAYS TO KILL [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/movie/Tony@Canon1211/6987564/234370.mp4
@@ -134939,9 +134987,6 @@ http://fortv.cc:8080/29904783/29904783/304718
 #EXTINF:-1 tvg-id="" tvg-name="RADIO SOK SULECIN [Opción 2]" tvg-logo="" group-title="New Radio Stations",RADIO SOK SULECIN [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/304891
-#EXTINF:-1 tvg-id="" tvg-name="TENIKUM ONE [Opción 2]" tvg-logo="" group-title="New Radio Stations",TENIKUM ONE [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/29904783/29904783/304906
 #EXTINF:-1 tvg-id="" tvg-name="RADIOSELECTION [Opción 2]" tvg-logo="" group-title="New Radio Stations",RADIOSELECTION [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/305073
@@ -135281,9 +135326,6 @@ http://fortv.cc:8080/29904783/29904783/311028
 #EXTINF:-1 tvg-id="" tvg-name="FREECODECAMP CODE RADIO [Opción 2]" tvg-logo="" group-title="New Radio Stations",FREECODECAMP CODE RADIO [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/311045
-#EXTINF:-1 tvg-id="" tvg-name="WMHT Classical 89.1 - Schenectady,NY [Opción 2]" tvg-logo="" group-title="New Radio Stations",WMHT Classical 89.1 - Schenectady,NY [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/29904783/29904783/311088
 #EXTINF:-1 tvg-id="" tvg-name="BDJ ELECTRONIC LOUNGE [Opción 2]" tvg-logo="" group-title="New Radio Stations",BDJ ELECTRONIC LOUNGE [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/311093
@@ -136064,40 +136106,40 @@ http://fortv.cc:8080/29904783/29904783/335279
 #EXTINF:-1 tvg-id="" tvg-name="DOUBLE TROUBLE [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg" group-title="2026 Movies",DOUBLE TROUBLE [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/movie/29904783/29904783/335290.mp4
-#EXTINF:-1 tvg-id="" tvg-name="RECORD MINIMAL [Opción 1]" tvg-logo="" group-title="New Radio Stations",RECORD MINIMAL [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="RECORD MINIMAL [Opción 2]" tvg-logo="" group-title="New Radio Stations",RECORD MINIMAL [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/306928
-#EXTINF:-1 tvg-id="" tvg-name="HTTP://RADIORECORD.HOSTINGRADIO.RU/PROGR96.AACP [Opción 1]" tvg-logo="" group-title="New Radio Stations",HTTP://RADIORECORD.HOSTINGRADIO.RU/PROGR96.AACP [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="HTTP://RADIORECORD.HOSTINGRADIO.RU/PROGR96.AACP [Opción 2]" tvg-logo="" group-title="New Radio Stations",HTTP://RADIORECORD.HOSTINGRADIO.RU/PROGR96.AACP [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/306931
-#EXTINF:-1 tvg-id="" tvg-name="HTTP://RADIORECORD.HOSTINGRADIO.RU/RAPCLASSICS96.AACP [Opción 1]" tvg-logo="" group-title="New Radio Stations",HTTP://RADIORECORD.HOSTINGRADIO.RU/RAPCLASSICS96.AACP [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="HTTP://RADIORECORD.HOSTINGRADIO.RU/RAPCLASSICS96.AACP [Opción 2]" tvg-logo="" group-title="New Radio Stations",HTTP://RADIORECORD.HOSTINGRADIO.RU/RAPCLASSICS96.AACP [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/306961
-#EXTINF:-1 tvg-id="" tvg-name="ETEPIRATEN.NL [Opción 1]" tvg-logo="" group-title="New Radio Stations",ETEPIRATEN.NL [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="ETEPIRATEN.NL [Opción 2]" tvg-logo="" group-title="New Radio Stations",ETEPIRATEN.NL [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/306972
-#EXTINF:-1 tvg-id="" tvg-name="RADIO AUTNTICA CALI 660 AM [Opción 1]" tvg-logo="" group-title="New Radio Stations",RADIO AUTNTICA CALI 660 AM [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="RADIO AUTNTICA CALI 660 AM [Opción 2]" tvg-logo="" group-title="New Radio Stations",RADIO AUTNTICA CALI 660 AM [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/306973
-#EXTINF:-1 tvg-id="" tvg-name="RADIO CANADA ICI MUSIQUE TROIS-RIVIERES - QC [Opción 1]" tvg-logo="" group-title="New Radio Stations",RADIO CANADA ICI MUSIQUE TROIS-RIVIERES - QC [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="RADIO CANADA ICI MUSIQUE TROIS-RIVIERES - QC [Opción 2]" tvg-logo="" group-title="New Radio Stations",RADIO CANADA ICI MUSIQUE TROIS-RIVIERES - QC [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/306995
-#EXTINF:-1 tvg-id="" tvg-name="HTTP://KZRADIO.MEDIACAST.CO.IL/KZRADIO_LIVE/KZRADIO/ICECAST.AUDIO [Opción 1]" tvg-logo="" group-title="New Radio Stations",HTTP://KZRADIO.MEDIACAST.CO.IL/KZRADIO_LIVE/KZRADIO/ICECAST.AUDIO [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="HTTP://KZRADIO.MEDIACAST.CO.IL/KZRADIO_LIVE/KZRADIO/ICECAST.AUDIO [Opción 2]" tvg-logo="" group-title="New Radio Stations",HTTP://KZRADIO.MEDIACAST.CO.IL/KZRADIO_LIVE/KZRADIO/ICECAST.AUDIO [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/307021
-#EXTINF:-1 tvg-id="" tvg-name="TENOBASE.FM AAC 256K [Opción 1]" tvg-logo="" group-title="New Radio Stations",TENOBASE.FM AAC 256K [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="TENOBASE.FM AAC 256K [Opción 2]" tvg-logo="" group-title="New Radio Stations",TENOBASE.FM AAC 256K [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/307037
-#EXTINF:-1 tvg-id="" tvg-name="NDR 2 [Opción 1]" tvg-logo="" group-title="New Radio Stations",NDR 2 [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="NDR 2 [Opción 2]" tvg-logo="" group-title="New Radio Stations",NDR 2 [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/307127
-#EXTINF:-1 tvg-id="" tvg-name="RDI 1 DEBRECEN [Opción 1]" tvg-logo="" group-title="New Radio Stations",RDI 1 DEBRECEN [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="RDI 1 DEBRECEN [Opción 2]" tvg-logo="" group-title="New Radio Stations",RDI 1 DEBRECEN [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/307247
-#EXTINF:-1 tvg-id="" tvg-name="ROOM TEMPERATURE [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rRdpqidh2RCgdf2fFHTECQMZ1xF.jpg" group-title="2025 MOVIES",ROOM TEMPERATURE [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="ROOM TEMPERATURE [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rRdpqidh2RCgdf2fFHTECQMZ1xF.jpg" group-title="2025 MOVIES",ROOM TEMPERATURE [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/movie/29904783/29904783/318361.mp4
-#EXTINF:-1 tvg-id="" tvg-name="WINTERSET [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k8ZlT5VMv3HaD8Up2afmaXnjiDf.jpg" group-title="2025 MOVIES",WINTERSET [Opción 1]
+#EXTINF:-1 tvg-id="" tvg-name="WINTERSET [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k8ZlT5VMv3HaD8Up2afmaXnjiDf.jpg" group-title="2025 MOVIES",WINTERSET [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/movie/29904783/29904783/318363.mp4
 #EXTINF:-1 tvg-id="" tvg-name="PIZZA UNDER FIRE [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/17VU3cN3apSe7KyIWexBkBvEcOc.jpg" group-title="2025 MOVIES",PIZZA UNDER FIRE [Opción 2]
@@ -144392,39 +144434,3 @@ http://fortv.cc:8080/series/29904783/29904783/334834.mkv
 #EXTINF:-1 tvg-id="" tvg-name="CUPERTINO S01 E01 [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sPSiHWRPyxEckrNPyLZ3tb5Tm0K.jpg" group-title="2026 TV Series",CUPERTINO S01 E01 [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/series/29904783/29904783/335350.mkv
-#EXTINF:-1 tvg-id="" tvg-name="RECORD MINIMAL [Opción 2]" tvg-logo="" group-title="New Radio Stations",RECORD MINIMAL [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/306928
-#EXTINF:-1 tvg-id="" tvg-name="HTTP://RADIORECORD.HOSTINGRADIO.RU/PROGR96.AACP [Opción 2]" tvg-logo="" group-title="New Radio Stations",HTTP://RADIORECORD.HOSTINGRADIO.RU/PROGR96.AACP [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/306931
-#EXTINF:-1 tvg-id="" tvg-name="HTTP://RADIORECORD.HOSTINGRADIO.RU/RAPCLASSICS96.AACP [Opción 2]" tvg-logo="" group-title="New Radio Stations",HTTP://RADIORECORD.HOSTINGRADIO.RU/RAPCLASSICS96.AACP [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/306961
-#EXTINF:-1 tvg-id="" tvg-name="ETEPIRATEN.NL [Opción 2]" tvg-logo="" group-title="New Radio Stations",ETEPIRATEN.NL [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/306972
-#EXTINF:-1 tvg-id="" tvg-name="RADIO AUTNTICA CALI 660 AM [Opción 2]" tvg-logo="" group-title="New Radio Stations",RADIO AUTNTICA CALI 660 AM [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/306973
-#EXTINF:-1 tvg-id="" tvg-name="RADIO CANADA ICI MUSIQUE TROIS-RIVIERES - QC [Opción 2]" tvg-logo="" group-title="New Radio Stations",RADIO CANADA ICI MUSIQUE TROIS-RIVIERES - QC [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/306995
-#EXTINF:-1 tvg-id="" tvg-name="HTTP://KZRADIO.MEDIACAST.CO.IL/KZRADIO_LIVE/KZRADIO/ICECAST.AUDIO [Opción 2]" tvg-logo="" group-title="New Radio Stations",HTTP://KZRADIO.MEDIACAST.CO.IL/KZRADIO_LIVE/KZRADIO/ICECAST.AUDIO [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/307021
-#EXTINF:-1 tvg-id="" tvg-name="TENOBASE.FM AAC 256K [Opción 2]" tvg-logo="" group-title="New Radio Stations",TENOBASE.FM AAC 256K [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/307037
-#EXTINF:-1 tvg-id="" tvg-name="NDR 2 [Opción 2]" tvg-logo="" group-title="New Radio Stations",NDR 2 [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/307127
-#EXTINF:-1 tvg-id="" tvg-name="RDI 1 DEBRECEN [Opción 2]" tvg-logo="" group-title="New Radio Stations",RDI 1 DEBRECEN [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/Nc0hGw/732938/307247
-#EXTINF:-1 tvg-id="" tvg-name="ROOM TEMPERATURE [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rRdpqidh2RCgdf2fFHTECQMZ1xF.jpg" group-title="2025 MOVIES",ROOM TEMPERATURE [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/movie/Nc0hGw/732938/318361.mp4
-#EXTINF:-1 tvg-id="" tvg-name="WINTERSET [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k8ZlT5VMv3HaD8Up2afmaXnjiDf.jpg" group-title="2025 MOVIES",WINTERSET [Opción 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-http://fortv.cc:8080/movie/Nc0hGw/732938/318363.mp4
