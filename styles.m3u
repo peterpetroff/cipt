@@ -119810,6 +119810,9 @@ http://fortv.cc:8080/movie/Tony@Canon1211/6987564/335822.mp4
 #EXTINF:-1 tvg-id="" tvg-name="BATMAN: KNIGHTFALL PART 2: KNIGHTQUEST [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg" group-title="Cartoon Movies",BATMAN: KNIGHTFALL PART 2: KNIGHTQUEST [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/movie/Tony@Canon1211/6987564/335866.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WHEN A WITNESS RECANTS [Opción 1]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jWHwiwbLAjLCg9WZlE1eMKvV5Nr.jpg" group-title="2026 Movies",WHEN A WITNESS RECANTS [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/movie/Tony@Canon1211/6987564/335998.mp4
 #EXTINF:-1 tvg-id="" tvg-name="RECORD MINIMAL [Opción 1]" tvg-logo="" group-title="New Radio Stations",RECORD MINIMAL [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/Tony@Canon1211/6987564/306928
@@ -137447,6 +137450,9 @@ http://fortv.cc:8080/movie/29904783/29904783/335822.mp4
 #EXTINF:-1 tvg-id="" tvg-name="BATMAN: KNIGHTFALL PART 2: KNIGHTQUEST [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg" group-title="Cartoon Movies",BATMAN: KNIGHTFALL PART 2: KNIGHTQUEST [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/movie/29904783/29904783/335866.mkv
+#EXTINF:-1 tvg-id="" tvg-name="WHEN A WITNESS RECANTS [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jWHwiwbLAjLCg9WZlE1eMKvV5Nr.jpg" group-title="2026 Movies",WHEN A WITNESS RECANTS [Opción 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://fortv.cc:8080/movie/29904783/29904783/335998.mp4
 #EXTINF:-1 tvg-id="" tvg-name="RECORD MINIMAL [Opción 2]" tvg-logo="" group-title="New Radio Stations",RECORD MINIMAL [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/29904783/29904783/306928
