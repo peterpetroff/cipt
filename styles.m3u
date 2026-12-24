@@ -22451,6 +22451,9 @@ http://starlatino.tv:8880/56987499846/qsFABugEV72C/571099
 #EXTINF:-1 tvg-id="" tvg-name="**TELECINCO** [Opción 1]" tvg-logo="https://th.bing.com/th/id/OIP.VTmFke-QFUG6Z5P9mtoIqwHaHO?rs=1&pid=ImgDetMain" group-title="⭐️ Spain TDT",**TELECINCO** [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/56987499846/qsFABugEV72C/571108
+#EXTINF:-1 tvg-id="" tvg-name="MADE IN ABYSS: MEZAMERU SHINPI CAM [Opción 1]" tvg-logo="http://redworld.pro:8880/images/12657d26184aa31517a420935ec29bc1.jpg" group-title="⭐️ Estrenos 2026 ⭐️",MADE IN ABYSS: MEZAMERU SHINPI CAM [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/movie/56987499846/qsFABugEV72C/571207.mp4
 #EXTINF:-1 tvg-id="" tvg-name="22.11.63 S01 E03 [Opción 1]" tvg-logo="http://redworld.pro:8880/images/e0bc62f08ce818068ec8f8ee63c7fc2b.jpg" group-title="⭐️ Series Ciencia Ficción",22.11.63 S01 E03 [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/56987499846/qsFABugEV72C/461565.mp4
@@ -63200,6 +63203,9 @@ http://starlatino.tv:8880/series/56987499846/qsFABugEV72C/570439.mp4
 #EXTINF:-1 tvg-id="" tvg-name="SOLO ASESINATOS EN EL EDIFICIO S06 E04 [Opción 1]" tvg-logo="http://redworld.pro:8880/images/1c921b28c4c1bf19adfded14aadee016.jpg" group-title="⭐️ Series Disney ",SOLO ASESINATOS EN EL EDIFICIO S06 E04 [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/56987499846/qsFABugEV72C/570440.mp4
+#EXTINF:-1 tvg-id="" tvg-name="SOLO ASESINATOS EN EL EDIFICIO S06 E05 [Opción 1]" tvg-logo="http://redworld.pro:8880/images/ee96d1b2f2ddfe04dcc9efb010658b6f.jpg" group-title="⭐️ Series Disney ",SOLO ASESINATOS EN EL EDIFICIO S06 E05 [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/series/56987499846/qsFABugEV72C/571205.mp4
 #EXTINF:-1 tvg-id="" tvg-name="AGATHA EN TODAS PARTES S01 E01 [Opción 1]" tvg-logo="http://redworld.pro:8880/images/64e39eeb9f544e4f1fe8a725cc8de1c8.jpg" group-title="⭐️ Series Disney ",AGATHA EN TODAS PARTES S01 E01 [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/56987499846/qsFABugEV72C/570267.mp4
@@ -69074,6 +69080,9 @@ http://starlatino.tv:8880/iptv044/eQqBgPMhWAku/571099
 #EXTINF:-1 tvg-id="" tvg-name="**TELECINCO** [Opción 2]" tvg-logo="https://th.bing.com/th/id/OIP.VTmFke-QFUG6Z5P9mtoIqwHaHO?rs=1&pid=ImgDetMain" group-title="⭐️ Spain TDT",**TELECINCO** [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/iptv044/eQqBgPMhWAku/571108
+#EXTINF:-1 tvg-id="" tvg-name="MADE IN ABYSS: MEZAMERU SHINPI CAM [Opción 2]" tvg-logo="http://redworld.pro:8880/images/12657d26184aa31517a420935ec29bc1.jpg" group-title="⭐️ Estrenos 2026 ⭐️",MADE IN ABYSS: MEZAMERU SHINPI CAM [Opción 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/movie/iptv044/eQqBgPMhWAku/571207.mp4
 #EXTINF:-1 tvg-id="" tvg-name="22.11.63 S01 E03 [Opción 2]" tvg-logo="http://redworld.pro:8880/images/e0bc62f08ce818068ec8f8ee63c7fc2b.jpg" group-title="⭐️ Series Ciencia Ficción",22.11.63 S01 E03 [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/461565.mp4
@@ -109517,6 +109526,9 @@ http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/570439.mp4
 #EXTINF:-1 tvg-id="" tvg-name="SOLO ASESINATOS EN EL EDIFICIO S06 E04 [Opción 2]" tvg-logo="http://redworld.pro:8880/images/1c921b28c4c1bf19adfded14aadee016.jpg" group-title="⭐️ Series Disney ",SOLO ASESINATOS EN EL EDIFICIO S06 E04 [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/570440.mp4
+#EXTINF:-1 tvg-id="" tvg-name="SOLO ASESINATOS EN EL EDIFICIO S06 E05 [Opción 2]" tvg-logo="http://redworld.pro:8880/images/ee96d1b2f2ddfe04dcc9efb010658b6f.jpg" group-title="⭐️ Series Disney ",SOLO ASESINATOS EN EL EDIFICIO S06 E05 [Opción 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/571205.mp4
 #EXTINF:-1 tvg-id="" tvg-name="AGATHA EN TODAS PARTES S01 E01 [Opción 2]" tvg-logo="http://redworld.pro:8880/images/64e39eeb9f544e4f1fe8a725cc8de1c8.jpg" group-title="⭐️ Series Disney ",AGATHA EN TODAS PARTES S01 E01 [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/570267.mp4
@@ -145883,4 +145895,3 @@ http://fortv.cc:8080/series/29904783/29904783/335853.mkv
 #EXTINF:-1 tvg-id="" tvg-name="DEEP WATER SECRETS S01 E08 [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m2SpGQTYPVqNwx5C9vRnnIhVT6S.jpg" group-title="Docuseries",DEEP WATER SECRETS S01 E08 [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/series/29904783/29904783/335854.mkv
-# Actualizado: Thu Dec 24 13:17:54 UTC 2026
