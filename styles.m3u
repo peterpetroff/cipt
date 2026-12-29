@@ -55412,6 +55412,12 @@ http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/571212.mp4
 #EXTINF:-1 tvg-id="" tvg-name="HARRY POTTER S01 E02 [Opción 1]" tvg-logo="http://redworld.pro:8880/images/7e349e98dc0c10e173eeb316aa6e2358.jpg" group-title="⭐️ Series HBO ",HARRY POTTER S01 E02 [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/571213.mp4
+#EXTINF:-1 tvg-id="" tvg-name="LA DALIA NUNCA SE MARITA S01 E01 [Opción 1]" tvg-logo="http://redworld.pro:8880/images/05eb893723b611ec85264d02c22d11f9.jpg" group-title="⭐️ Series Netflix ",LA DALIA NUNCA SE MARITA S01 E01 [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/571254.mp4
+#EXTINF:-1 tvg-id="" tvg-name="LA DALIA NUNCA SE MARITA S01 E08 [Opción 1]" tvg-logo="http://redworld.pro:8880/images/ea0bdcff5ec519b06a30e81c9000660c.jpg" group-title="⭐️ Series Netflix ",LA DALIA NUNCA SE MARITA S01 E08 [Opción 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/series/iptv044/eQqBgPMhWAku/571261.mp4
 #EXTINF:-1 tvg-id="" tvg-name="RADIO ARAUCANA [Opción 2]" tvg-logo="http://goldfull.pro:8880/images/28549c31aec3e6498877bf73a10e53f4.png" group-title="⭐️ RADIOS CHILE",RADIO ARAUCANA [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/hnwevrcczz/LbCzjx9aEjXr/166714
@@ -101750,6 +101756,12 @@ http://starlatino.tv:8880/series/hnwevrcczz/LbCzjx9aEjXr/571212.mp4
 #EXTINF:-1 tvg-id="" tvg-name="HARRY POTTER S01 E02 [Opción 2]" tvg-logo="http://redworld.pro:8880/images/7e349e98dc0c10e173eeb316aa6e2358.jpg" group-title="⭐️ Series HBO ",HARRY POTTER S01 E02 [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/series/hnwevrcczz/LbCzjx9aEjXr/571213.mp4
+#EXTINF:-1 tvg-id="" tvg-name="LA DALIA NUNCA SE MARITA S01 E01 [Opción 2]" tvg-logo="http://redworld.pro:8880/images/05eb893723b611ec85264d02c22d11f9.jpg" group-title="⭐️ Series Netflix ",LA DALIA NUNCA SE MARITA S01 E01 [Opción 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/series/hnwevrcczz/LbCzjx9aEjXr/571254.mp4
+#EXTINF:-1 tvg-id="" tvg-name="LA DALIA NUNCA SE MARITA S01 E08 [Opción 2]" tvg-logo="http://redworld.pro:8880/images/ea0bdcff5ec519b06a30e81c9000660c.jpg" group-title="⭐️ Series Netflix ",LA DALIA NUNCA SE MARITA S01 E08 [Opción 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+http://starlatino.tv:8880/series/hnwevrcczz/LbCzjx9aEjXr/571261.mp4
 #EXTINF:-1 tvg-id="" tvg-name="2NE1 1ST JAPAN TOUR \ [Opción 1]" tvg-logo="http://redworld.pro:8880/images/f93ed9421a24b66ea9ffec1faa408b20.jpg" group-title="⭐️Conciertos",2NE1 1ST JAPAN TOUR \ [Opción 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://starlatino.tv:8880/movie/Pancho11/RfB38XHJgUSX/558592.mkv
@@ -138491,4 +138503,3 @@ http://fortv.cc:8080/series/29904783/29904783/335853.mkv
 #EXTINF:-1 tvg-id="" tvg-name="DEEP WATER SECRETS S01 E08 [Opción 2]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m2SpGQTYPVqNwx5C9vRnnIhVT6S.jpg" group-title="Docuseries",DEEP WATER SECRETS S01 E08 [Opción 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://fortv.cc:8080/series/29904783/29904783/335854.mkv
-# Actualizado: Tue Dec 29 14:36:27 UTC 2026
